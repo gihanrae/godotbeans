@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeResource" load_steps=2 format=3 uid="uid://qvsrq2k2i4o1"]
+
+[ext_resource type="Script" uid="uid://dtkotwuxh13vj" path="res://resources/upgrade/upgrade_resource.gd" id="1_3til0"]
+
+[resource]
+script = ExtResource("1_3til0")
+id = "damage"
+display_name = "Increased Damage"
+description = "Increases damamage by 1."
+metadata/_custom_type_script = "uid://dtkotwuxh13vj"

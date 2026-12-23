@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://0yytv482dr8v"]
+
+[ext_resource type="Texture2D" uid="uid://chvcwpy3kdseg" path="res://assets/ui/crosshair.png" id="1_h8blf"]
+[ext_resource type="Script" uid="uid://bq500t7h8lyc7" path="res://autoload/cursor.gd" id="1_mp8dx"]
+
+[node name="Cursor" type="CanvasLayer"]
+process_mode = 3
+layer = 100
+script = ExtResource("1_mp8dx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_h8blf")

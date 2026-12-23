@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://blugwf0qd326g"]
+
+[ext_resource type="Script" uid="uid://eekl1hjltmg1" path="res://autoload/ui_audio_manager.gd" id="1_knglf"]
+[ext_resource type="AudioStream" uid="uid://dvbslyew6227k" path="res://assets/audio/button.wav" id="2_mv3kq"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_i3rpe"]
+random_pitch = 1.1
+random_volume_offset_db = 2.0
+streams_count = 1
+stream_0/stream = ExtResource("2_mv3kq")
+
+[node name="UIAudioManager" type="Node"]
+process_mode = 3
+script = ExtResource("1_knglf")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_i3rpe")
+volume_db = -2.0
+bus = &"sfx"
